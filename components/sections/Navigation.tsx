@@ -88,32 +88,19 @@ export default function Navigation() {
             scrolled ? "px-5 py-2.5" : "px-6 py-3.5"
           )}
         >
-          {/* Logo */}
+          {/* Logo — circular mark reads on both dark and light backgrounds */}
           <a
             href="#"
             className="relative flex items-center shrink-0"
+            aria-label="IP Foundation"
           >
             <Image
-              src="/images/whitetextnobg.png"
+              src="/images/logo_nobg.png"
               alt="IP Foundation"
-              width={120}
+              width={40}
               height={40}
               priority
-              className={cn(
-                "h-8 w-auto object-contain transition-opacity duration-400",
-                onLight ? "opacity-0" : "opacity-100"
-              )}
-            />
-            <Image
-              src="/images/blacktextnobg.png"
-              alt="IP Foundation"
-              width={120}
-              height={40}
-              priority
-              className={cn(
-                "absolute inset-0 h-8 w-auto object-contain transition-opacity duration-400",
-                onLight ? "opacity-100" : "opacity-0"
-              )}
+              className="h-9 w-9 object-contain"
             />
           </a>
 

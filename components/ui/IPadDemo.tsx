@@ -75,7 +75,7 @@ const screens = [
 function StatusPill({ status }: { status: Campaign["status"] }) {
   const styles = {
     LIVE: "border-emerald-400/20 bg-emerald-400/10 text-emerald-300",
-    APPROVED: "border-blue-400/20 bg-blue-400/10 text-blue-300",
+    APPROVED: "border-red-400/20 bg-red-400/10 text-red-300",
     SUCCESS: "border-emerald-400/20 bg-emerald-400/10 text-emerald-300",
     REVIEW: "border-amber-300/20 bg-amber-300/10 text-amber-200",
   };
@@ -362,9 +362,9 @@ export default function IPadDemo({ activeScreen }: { activeScreen: number }) {
           <div className="absolute inset-[5px] rounded-[29px] border border-black/60" />
           <div className="relative h-full overflow-hidden rounded-[26px] border border-black bg-[#05060a] shadow-[inset_0_0_0_1px_rgba(255,255,255,0.04)]">
             <div className="pointer-events-none absolute inset-0 z-20 bg-[linear-gradient(115deg,rgba(255,255,255,0.18)_0%,rgba(255,255,255,0.06)_16%,transparent_34%,transparent_68%,rgba(255,255,255,0.05)_100%)]" />
-            <div className="absolute left-1/2 top-2 z-30 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-black shadow-[0_0_0_1px_rgba(255,255,255,0.12),inset_0_0_3px_rgba(37,99,235,0.8)]" />
+            <div className="absolute left-1/2 top-2 z-30 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-black shadow-[0_0_0_1px_rgba(255,255,255,0.12),inset_0_0_3px_rgba(229,35,30,0.8)]" />
 
-            <div className="flex h-full flex-col bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.12),transparent_34%),#05060a]">
+            <div className="flex h-full flex-col bg-[radial-gradient(circle_at_top_right,rgba(229,35,30,0.12),transparent_34%),#05060a]">
               <div className="flex items-center justify-between px-4 pb-1.5 pt-3 text-[7px] text-white/35">
                 <span className="font-mono">9:41</span>
                 <div className="flex items-center gap-1.5">
@@ -410,7 +410,7 @@ export default function IPadDemo({ activeScreen }: { activeScreen: number }) {
           className="absolute inset-[-90px] -z-10 blur-3xl"
           style={{
             background:
-              "radial-gradient(ellipse at center, rgba(37,99,235,0.18) 0%, transparent 68%)",
+              "radial-gradient(ellipse at center, rgba(229,35,30,0.16) 0%, transparent 68%)",
           }}
         />
       </div>

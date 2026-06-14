@@ -43,7 +43,7 @@ export default function HeroSection() {
           className="object-cover object-[28%_center]"
         />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(0,0,0,0.74)_0%,rgba(0,0,0,0.28)_38%,rgba(0,0,0,0.68)_100%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_34%,rgba(37,99,235,0.18),transparent_34%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_70%_34%,rgba(229,35,30,0.16),transparent_34%)]" />
         <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black via-black/55 to-transparent" />
       </div>
 

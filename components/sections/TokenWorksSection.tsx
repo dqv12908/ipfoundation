@@ -82,7 +82,7 @@ export default function TokenWorksSection() {
 
                   {/* Mobile node */}
                   <div className="md:hidden absolute left-4 top-6 -translate-x-1/2 z-10">
-                    <div className="w-3 h-3 bg-[#2563EB]" />
+                    <div className="w-3 h-3 bg-accent-blue" />
                   </div>
 
                   {isLeft ? (
@@ -99,7 +99,7 @@ export default function TokenWorksSection() {
                         <p className="text-zinc-600 leading-relaxed mb-3">
                           {step.description}
                         </p>
-                        <span className="inline-block px-3 py-1 border border-[#2563EB]/20 text-[#2563EB] text-sm font-medium">
+                        <span className="inline-block px-3 py-1 border border-accent-blue/20 text-accent-blue text-sm font-medium">
                           {step.detail}
                         </span>
                       </Wrapper>
@@ -120,7 +120,7 @@ export default function TokenWorksSection() {
                         <p className="text-zinc-600 leading-relaxed mb-3">
                           {step.description}
                         </p>
-                        <span className="inline-block px-3 py-1 border border-[#2563EB]/20 text-[#2563EB] text-sm font-medium">
+                        <span className="inline-block px-3 py-1 border border-accent-blue/20 text-accent-blue text-sm font-medium">
                           {step.detail}
                         </span>
                       </Wrapper>

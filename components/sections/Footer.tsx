@@ -16,13 +16,13 @@ export default function Footer() {
         {/* Top row: logo + links */}
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 mb-8">
           {/* Logo */}
-          <a href="#" className="block">
+          <a href="#" className="block" aria-label="IP Foundation">
             <Image
-              src="/images/whitetextnobg.png"
+              src="/images/logo_nobg.png"
               alt="IP Foundation"
-              width={140}
-              height={46}
-              className="h-9 w-auto object-contain"
+              width={44}
+              height={44}
+              className="h-11 w-11 object-contain"
             />
           </a>
 

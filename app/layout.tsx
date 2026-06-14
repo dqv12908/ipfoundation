@@ -32,6 +32,13 @@ export const metadata: Metadata = {
     "token hóa",
   ],
   authors: [{ name: "IP Foundation" }],
+  icons: {
+    icon: [
+      { url: "/images/logo_nobg.png", type: "image/png" },
+      { url: "/images/icon.ico", sizes: "any" },
+    ],
+    apple: "/images/logo_nobg.png",
+  },
   openGraph: {
     title: "IP Foundation - Launchpad Mã hóa Sáng chế & IP Khoa học",
     description:

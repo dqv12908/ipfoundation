@@ -29,7 +29,12 @@ export default function SectionTitle({
       )}
     >
       {overline && (
-        <p className="text-accent-blue text-xs font-heading font-medium uppercase tracking-widest mb-4">
+        <p
+          className={cn(
+            "text-xs font-heading font-medium uppercase tracking-widest mb-4",
+            light ? "text-zinc-500" : "text-text-secondary"
+          )}
+        >
           {overline}
         </p>
       )}
@@ -43,7 +48,8 @@ export default function SectionTitle({
       </h2>
       <div
         className={cn(
-          "h-px w-12 bg-accent-blue mb-4",
+          "h-px w-12 mb-4",
+          light ? "bg-zinc-300" : "bg-white/20",
           align === "center" && "mx-auto"
         )}
       />

@@ -12,7 +12,7 @@ export default function AccentText({
   as: Tag = "span",
 }: AccentTextProps) {
   return (
-    <Tag className={cn("text-accent-blue font-black", className)}>
+    <Tag className={cn("font-black", className)}>
       {children}
     </Tag>
   );

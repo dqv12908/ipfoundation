@@ -120,7 +120,7 @@ export default function SolutionSection() {
 
       <div
         className={cn(
-          "relative hidden lg:flex lg:min-h-screen lg:items-center lg:overflow-hidden",
+          "relative hidden lg:flex lg:min-h-screen lg:items-center lg:overflow-hidden lg:pt-28",
           pinMode === "before" &&
             "lg:absolute lg:left-0 lg:right-0 lg:top-0",
           pinMode === "active" &&

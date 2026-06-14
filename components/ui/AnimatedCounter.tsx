@@ -50,7 +50,7 @@ export default function AnimatedCounter({ value, label }: AnimatedCounterProps) 
 
   return (
     <div ref={ref} className="text-center">
-      <div className="font-heading text-2xl md:text-3xl font-black text-accent-blue tabular-nums">
+      <div className="font-heading text-2xl md:text-3xl font-black text-text-primary tabular-nums">
         {display}
       </div>
       <div className="text-text-secondary text-xs uppercase tracking-widest mt-1">

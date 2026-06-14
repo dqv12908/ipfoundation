@@ -37,7 +37,7 @@ export default function ProblemSection() {
   return (
     <section id="van-de" className="section-light relative overflow-hidden py-20 md:py-28">
       <div className="absolute inset-x-0 top-0 h-px bg-black/10" />
-      <div className="absolute right-0 top-0 hidden h-full w-1/3 bg-[linear-gradient(90deg,transparent,rgba(37,99,235,0.05))] lg:block" />
+      <div className="absolute right-0 top-0 hidden h-full w-1/3 bg-[linear-gradient(90deg,transparent,rgba(229,35,30,0.05))] lg:block" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionTitle
           title={PROBLEM.sectionTitle}
