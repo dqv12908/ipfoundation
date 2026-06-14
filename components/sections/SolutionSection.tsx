@@ -16,6 +16,9 @@ export default function SolutionSection() {
   const [pinMode, setPinMode] = useState<"before" | "active" | "after">(
     "before"
   );
+  // Uniformly scale the pinned composition so it always fits below the fixed
+  // navbar on shorter viewports, instead of nudging individual elements.
+  const [scale, setScale] = useState(1);
 
   useEffect(() => {
     const update = () => {
@@ -24,6 +27,13 @@ export default function SolutionSection() {
 
       const rect = section.getBoundingClientRect();
       const scrollable = rect.height - window.innerHeight;
+
+      // Natural content is ~820px tall (tallest pillar). Reserve ~172px so the
+      // title clears the fixed navbar with a small gap, centered. Scale down
+      // (never up) so the whole composition always stays in view.
+      const fit = (window.innerHeight - 172) / 820;
+      setScale(Math.min(1, Math.max(0.6, fit)));
+
       if (rect.top > 0) {
         setPinMode("before");
       } else if (rect.bottom <= window.innerHeight) {
@@ -120,7 +130,7 @@ export default function SolutionSection() {
 
       <div
         className={cn(
-          "relative hidden lg:flex lg:min-h-screen lg:items-center lg:overflow-hidden lg:pt-28",
+          "relative hidden lg:flex lg:min-h-screen lg:items-center lg:overflow-hidden",
           pinMode === "before" &&
             "lg:absolute lg:left-0 lg:right-0 lg:top-0",
           pinMode === "active" &&
@@ -129,7 +139,10 @@ export default function SolutionSection() {
             "lg:absolute lg:bottom-0 lg:left-0 lg:right-0"
         )}
       >
-        <div className="mx-auto w-full max-w-7xl px-8">
+        <div
+          className="mx-auto w-full max-w-7xl px-8"
+          style={{ transform: `scale(${scale})`, transformOrigin: "center center" }}
+        >
           <SectionTitle
             title={SOLUTION.sectionTitle}
             subtitle={SOLUTION.sectionSubtitle}
